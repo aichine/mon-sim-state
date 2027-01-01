@@ -7,7 +7,7 @@
   "entry": 0.00958,
   "openCostHalf": 0,
   "spot": 500000,
-  "futures_label": "合约线 #1 · 已全平，空仓等信号",
+  "futures_label": "合约引擎 #1 · 已全平，等待信号",
   "levels": [
     [
       0.0098,
