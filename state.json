@@ -61,7 +61,7 @@
  "state_as_of": "2027-01-01T21:05:00+07:00",
  "disclaimer": "纯模拟，非真实账户，非投资建议",
  "sync_test_at": "2027-01-01T11:29:28+07:00",
- "last_sync_at": "2027-01-01T20:55:37+07:00",
+ "last_sync_at": "2027-01-01T21:05:39+07:00",
  "target_mon": 1000000,
  "risk_limit_mon": -150000,
  "single_risk_mon": 20000,
