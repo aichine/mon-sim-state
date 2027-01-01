@@ -50,7 +50,7 @@
   "last_sync_at": "2027-01-01T12:00:07+07:00",
   "target_mon": 1000000,
   "risk_limit_mon": -150000,
-  "single_risk_mon": 50000,
+  "single_risk_mon": 20000,
   "max_notional_mon": 5000000,
   "deadline": null,
   "daily_trade_required": true,
@@ -136,5 +136,37 @@
   "daily_pnl": -11341,
   "consec_losses": 1,
   "halted_until": null,
-  "daily_date": "2027-01-01"
+  "daily_date": "2027-01-01",
+  "config": {
+    "primary_symbol": "MON",
+    "single_risk_mon": 20000,
+    "meme_risk_mon": 10000,
+    "a_grade_risk_mon": 35000,
+    "max_positions": 3,
+    "max_total_risk_mon": 60000,
+    "daily_loss_limit_mon": 60000,
+    "risk_limit_mon": -150000,
+    "target_mon": 1000000,
+    "cost_per_side": {
+      "major_alt": 0.001,
+      "meme": 0.002
+    },
+    "funding_fee_accounted": true,
+    "mode": "paper_trading_only"
+  },
+  "stats": {
+    "mon": {
+      "realized": 28448,
+      "wins": 1,
+      "losses": 0,
+      "trades": 1
+    },
+    "others": {
+      "realized": -11341,
+      "wins": 0,
+      "losses": 1,
+      "trades": 1
+    }
+  },
+  "scan_log": []
 }
