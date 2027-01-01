@@ -57,5 +57,6 @@
   "losses": 0,
   "universe": "majors+liquid_alts+meme_capped",
   "mode": "high_frequency_scalp",
-  "trades_per_day_target": "6-10"
+  "trades_per_day_target": "6-10",
+  "positions": []
 }
