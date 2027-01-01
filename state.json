@@ -224,7 +224,7 @@
     "single_risk_mon": 20000,
     "meme_risk_mon": 10000,
     "a_grade_risk_mon": 35000,
-    "max_positions": 3,
+    "max_positions": 5,
     "max_total_risk_mon": 60000,
     "daily_loss_limit_mon": 60000,
     "risk_limit_mon": -150000,
