@@ -2,12 +2,12 @@
   "type": "paper_trading_only",
   "read_only": true,
   "capital": 1000000,
-  "realized": 28448,
-  "pos": 2,
+  "realized": 17107,
+  "pos": 1,
   "entry": 0.00958,
   "openCostHalf": 0,
   "spot": 500000,
-  "futures_label": "合约 #2 NEAR多 + #3 TURBO多 持仓中",
+  "futures_label": "合约 #2 NEAR多 持仓中",
   "levels": [
     [
       0.0098,
@@ -43,9 +43,10 @@
     "01-01 12:08 标的放开：主流+高流动性山寨，meme 限仓 20,000",
     "01-01 12:09 切换高频模式：每日 6-10 笔日内短线，单笔风险 20,000",
     "01-01 12:31 合约 #2 NEAR @ $2.539 做多，止损 $2.514，止盈1 $2.590 / 止盈2 $2.641，风险 20,000 MON",
-    "01-01 12:31 合约 #3 TURBO @ $0.0005430 做多，止损 $0.0005349，止盈1 $0.0005593 / 止盈2 $0.0005702，风险 10,000 MON"
+    "01-01 12:31 合约 #3 TURBO @ $0.0005430 做多，止损 $0.0005349，止盈1 $0.0005593 / 止盈2 $0.0005702，风险 10,000 MON",
+    "01-01 12:49 合约 #3 TURBO 触及止损 $0.0005349 平仓，本笔 -11,341 MON（含成本），累计 +17,107 MON"
   ],
-  "state_as_of": "2027-01-01T12:31:00+07:00",
+  "state_as_of": "2027-01-01T12:49:00+07:00",
   "disclaimer": "纯模拟，非真实账户，非投资建议",
   "sync_test_at": "2027-01-01T11:29:28+07:00",
   "last_sync_at": "2027-01-01T12:00:07+07:00",
@@ -56,7 +57,7 @@
   "deadline": null,
   "daily_trade_required": true,
   "wins": 1,
-  "losses": 0,
+  "losses": 1,
   "universe": "majors+liquid_alts+meme_capped",
   "mode": "high_frequency_scalp",
   "trades_per_day_target": "6-10",
@@ -71,20 +72,6 @@
       "tp2": 2.641,
       "risk_mon": 20000,
       "notional_mon_eq": 2031200,
-      "opened_at": "2027-01-01T12:31:00+07:00",
-      "timeout_at": "2027-01-01T16:31:00+07:00",
-      "tp1_done": false
-    },
-    {
-      "id": 3,
-      "symbol": "TURBO-USDT-SWAP",
-      "side": "long",
-      "entry": 0.000543,
-      "stop": 0.0005349,
-      "tp1": 0.0005593,
-      "tp2": 0.0005702,
-      "risk_mon": 10000,
-      "notional_mon_eq": 670400,
       "opened_at": "2027-01-01T12:31:00+07:00",
       "timeout_at": "2027-01-01T16:31:00+07:00",
       "tp1_done": false
@@ -105,6 +92,11 @@
       "t": "2026-12-31T22:19:00+07:00",
       "total_mon": 1028448,
       "realized": 28448
+    },
+    {
+      "t": "2027-01-01T12:49:00+07:00",
+      "total_mon": 1017107,
+      "realized": 17107
     }
   ],
   "today_trades": 2,
