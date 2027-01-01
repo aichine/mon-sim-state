@@ -241,7 +241,9 @@
     "a_grade_risk_usdt": 315,
     "max_total_risk_usdt": 540,
     "daily_loss_limit_usdt": 540,
-    "capital_usdt": 10000
+    "capital_usdt": 10000,
+    "max_same_direction_risk_usdt": 360,
+    "scan_interval_min": 10
   },
   "stats": {
     "mon": {
@@ -511,5 +513,6 @@
       "status": "持仓中"
     }
   ],
-  "realized_usdt": 702.3
+  "realized_usdt": 702.3,
+  "daily_usdt": 442.57
 }
