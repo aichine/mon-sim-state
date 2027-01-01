@@ -58,5 +58,22 @@
   "universe": "majors+liquid_alts+meme_capped",
   "mode": "high_frequency_scalp",
   "trades_per_day_target": "6-10",
-  "positions": []
+  "positions": [],
+  "equity": [
+    {
+      "t": "2026-12-31T09:41:00+07:00",
+      "total_mon": 1000000,
+      "realized": 0
+    },
+    {
+      "t": "2026-12-31T20:34:00+07:00",
+      "total_mon": 1010201,
+      "realized": 10201
+    },
+    {
+      "t": "2026-12-31T22:19:00+07:00",
+      "total_mon": 1028448,
+      "realized": 28448
+    }
+  ]
 }
