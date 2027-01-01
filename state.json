@@ -2,12 +2,12 @@
   "type": "paper_trading_only",
   "read_only": true,
   "capital": 1000000,
-  "realized": 29547,
-  "pos": 3,
+  "realized": 62547,
+  "pos": 2,
   "entry": 0.00958,
   "openCostHalf": 0,
   "spot": 500000,
-  "futures_label": "合约 #2 NEAR多半仓 + #5 WLD多半仓（均已止盈1） + #6 MON多 持仓中",
+  "futures_label": "合约 #2 NEAR多半仓（已止盈1） + #6 MON多 持仓中",
   "levels": [
     [
       0.0098,
@@ -46,19 +46,20 @@
     "01-01 13:31 合约 #4 ENA 触及止损 $0.12163 平仓（触发价 $0.12181，复核 $0.12192），本笔 -23,929 MON（含成本），累计 -6,822 MON",
     "01-01 13:33 合约 #2 NEAR 触及止盈1 $2.590 平一半（触发价 $2.592，复核 $2.593），本段 +18,369 MON（含成本），止损移至入场价 $2.539，累计 +11,547 MON",
     "01-01 14:22 合约 #5 WLD 触及止盈1 $0.237456 平一半（触发价 $0.2378，复核 $0.2379），本段 +18,000 MON（含成本），止损移至入场价 $0.2328，累计 +29,547 MON",
-    "01-01 14:23 合约 #6 MON @ $0.009301 做多（突破计划位 $0.00927），止损 $0.009189，止盈1 $0.009524 / 止盈2 $0.00980，风险 5,000 MON（连亏2降至1/4）"
+    "01-01 14:23 合约 #6 MON @ $0.009301 做多（突破计划位 $0.00927），止损 $0.009189，止盈1 $0.009524 / 止盈2 $0.00980，风险 5,000 MON（连亏2降至1/4）",
+    "01-01 14:31 合约 #5 WLD 触及止盈2 $0.240948 全平剩余（触发价 $0.241，复核 $0.2416），本段 +33,000 MON（含成本），全单 +51,000 MON，累计 +62,547 MON"
   ],
-  "state_as_of": "2027-01-01T14:23:00+07:00",
+  "state_as_of": "2027-01-01T14:31:00+07:00",
   "disclaimer": "纯模拟，非真实账户，非投资建议",
   "sync_test_at": "2027-01-01T11:29:28+07:00",
-  "last_sync_at": "2027-01-01T14:24:06+07:00",
+  "last_sync_at": "2027-01-01T14:31:00+07:00",
   "target_mon": 1000000,
   "risk_limit_mon": -150000,
   "single_risk_mon": 20000,
   "max_notional_mon": 5000000,
   "deadline": null,
   "daily_trade_required": true,
-  "wins": 1,
+  "wins": 2,
   "losses": 2,
   "universe": "majors+liquid_alts+meme_capped",
   "mode": "high_frequency_scalp",
@@ -76,20 +77,6 @@
       "notional_mon_eq": 1015600,
       "opened_at": "2027-01-01T12:31:00+07:00",
       "timeout_at": "2027-01-01T16:31:00+07:00",
-      "tp1_done": true
-    },
-    {
-      "id": 5,
-      "symbol": "WLD-USDT-SWAP",
-      "side": "long",
-      "entry": 0.2328,
-      "stop": 0.2328,
-      "tp1": 0.237456,
-      "tp2": 0.240948,
-      "risk_mon": 0,
-      "notional_mon_eq": 1000000,
-      "opened_at": "2027-01-01T13:24:00+07:00",
-      "timeout_at": "2027-01-01T17:24:00+07:00",
       "tp1_done": true
     },
     {
@@ -157,13 +144,18 @@
       "t": "2027-01-01T14:23:00+07:00",
       "total_mon": 1060136,
       "realized": 29547
+    },
+    {
+      "t": "2027-01-01T14:31:00+07:00",
+      "total_mon": 1073574,
+      "realized": 62547
     }
   ],
   "today_trades": 5,
-  "today_realized_mon": 1099,
-  "consecutive_losses": 2,
-  "daily_pnl": 1099,
-  "consec_losses": 2,
+  "today_realized_mon": 34099,
+  "consecutive_losses": 0,
+  "daily_pnl": 34099,
+  "consec_losses": 0,
   "halted_until": null,
   "daily_date": "2027-01-01",
   "config": {
@@ -191,10 +183,10 @@
       "trades": 1
     },
     "others": {
-      "realized": 1099,
-      "wins": 0,
+      "realized": 34099,
+      "wins": 1,
       "losses": 2,
-      "trades": 2
+      "trades": 3
     }
   },
   "scan_log": [
