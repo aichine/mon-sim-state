@@ -692,10 +692,7 @@
   {
    "t": "2027-01-02T17:15:17.029440+07:00",
    "total_mon": 1040891,
-   "realized": 44781,
-   "realized_usdt": 405.32,
-   "unrealized_usdt": -35.2,
-   "equity_usdt": 10370.12
+   "realized": 44781
   }
  ],
  "daily_pnl": 0,
